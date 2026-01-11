@@ -44,3 +44,6 @@ function findStudentById(students, id) {
   const student = students.find(student => student.id === id);
   return student ? student : null;
 }
+
+console.log(findStudentById(students, 3)); 
+console.log(findStudentById(students, 10))
